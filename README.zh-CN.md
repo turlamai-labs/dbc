@@ -63,7 +63,7 @@ DBC
 
 ## API 手册、可运行示例与测试
 
-[完整 Scribble API 文档](dbc/scribblings/dbc.scrbl)说明条目模型、
+[完整 Scribble API 文档](dbc-doc/scribblings/dbc.scrbl)说明条目模型、
 无损序列化、Intel/Motorola 位布局、信号缩放和枚举表；
 手册中的合成 CAN DBC 示例会在文档构建时执行。
 [独立 quickstart](dbc/examples/quickstart.rkt)检查消息查找、
