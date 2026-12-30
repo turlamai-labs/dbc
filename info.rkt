@@ -1,5 +1,7 @@
 #lang info
 
+(define name "dbc")
+
 (define version "0.1")
 ;; Multi-collection package shape: the collection is the `dbc/` subdirectory.
 ;; `collection 'multi` is the standard declaration for this layout.
