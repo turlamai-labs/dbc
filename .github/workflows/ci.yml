@@ -39,4 +39,7 @@ jobs:
       - name: Run synthetic DBC codec quickstart
         run: racket dbc/examples/quickstart.rkt
       - name: Build Scribble reference and check package dependencies
-        run: raco setup --check-pkg-deps -l dbc
+        run: raco setup --check-pkg-deps -l dbc dbc-doc
+      - name: Render the manual from dbc-doc/
+        shell: bash
+        run: raco scribble --htmls --dest "$(pwd)/dbc-doc-render" dbc-doc/scribblings/dbc.scrbl

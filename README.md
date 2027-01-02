@@ -85,7 +85,7 @@ current switch value appear in a decode result.
 
 ## Reference, checked examples and tests
 
-The [Scribble API manual](dbc/scribblings/dbc.scrbl) describes the entry
+The [Scribble API manual](dbc-doc/scribblings/dbc.scrbl) describes the entry
 model, lossless serialization, Intel/Motorola bit layouts, scaled signal
 encoding and choice tables (unscaled integer DriveMode); its synthetic CAN DBC example is evaluated during
 documentation generation. A separate [executable quickstart](dbc/examples/quickstart.rkt)
